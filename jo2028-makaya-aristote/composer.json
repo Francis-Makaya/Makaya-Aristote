@@ -1,0 +1,6 @@
+{
+    "name": "jo2028/nom-prenom",
+    "description": "Site web des Jeux Olympiques 2028 – Projet E6 BTS SIO SLAM",
+    "require-dev": { "phpunit/phpunit": "^10.5" },
+    "autoload": { "files": ["includes/functions.php"] }
+}
