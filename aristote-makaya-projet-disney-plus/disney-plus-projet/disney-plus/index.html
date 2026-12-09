@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disney+ | Streaming de films, séries et bien plus</title>
+  <meta name="description" content="Abonnez-vous à Disney+ et profitez de milliers de films, séries, documentaires et productions originales Disney, Pixar, Marvel, Star Wars et National Geographic." />
+  <link rel="icon" href="img/favicon-v2.ico" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav__logo">
+        <img src="img/logo-disney.svg" alt="Disney+" class="nav__logo-img" />
+      </a>
+      <a href="index-en.html" class="nav__lang">
+        <img src="img/logo-planete.svg" alt="Globe" class="nav__lang-icon" />
+        <span>English</span>
+      </a>
+      <a href="#abonnement" class="btn btn--outline nav__cta">S'identifier</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="img/original_4.jpeg" alt="Films et séries Disney+" class="hero__bg-img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <img src="img/grand-logo-disney-plus.png" alt="Disney+" class="hero__logo" />
+      <h1 class="hero__title">Nouvelles productions originales,<br>grands films, séries cultes<br>et encore + en streaming</h1>
+      <p class="hero__sub">Sans coût additionnel. Sans engagement.*</p>
+      <div class="hero__form">
+        <input type="email" class="hero__input" placeholder="Adresse e-mail" aria-label="Adresse e-mail" />
+        <button class="btn btn--primary">S'inscrire</button>
+      </div>
+      <p class="hero__legal">Profitez de 12 mois au prix de 10 avec un abonnement Premium ou Standard annuel. Économisez par rapport à un abonnement mensuel.<br><small>* La réduction prend effet à la fin de la période d'abonnement en cours. Abonnement requis.</small></p>
+      <div class="hero__scroll">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 16l-6-6h12l-6 6z" fill="#c0c0c0"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXCLUSIF -->
+  <section class="exclusif">
+    <div class="exclusif__inner">
+      <div class="exclusif__text">
+        <h2 class="section-title">Seulement sur Disney+</h2>
+        <p>Des séries et productions originales exclusives que vous ne trouverez sur aucun autre service de streaming.</p>
+        <p class="exclusif__copy">© 2024 FX Rights Management LLC</p>
+      </div>
+      <div class="exclusif__img-wrap">
+        <img src="img/original_2.jpeg" alt="Shogun - FX" class="exclusif__img" />
+      </div>
+    </div>
+    <div class="exclusif__carousel">
+      <img src="img/original_1.jpeg" alt="Contenu exclusif 1" class="exclusif__thumb" />
+      <img src="img/original_3.jpeg" alt="Contenu exclusif 2" class="exclusif__thumb" />
+      <img src="img/original.jpeg" alt="Contenu exclusif 3" class="exclusif__thumb" />
+      <img src="img/share-default.8bf3102623e935e7bc126df36b956b98.jpg" alt="Contenu exclusif 4" class="exclusif__thumb" />
+      <img src="img/original_9.png" alt="Contenu exclusif 5" class="exclusif__thumb" />
+    </div>
+  </section>
+
+  <!-- ABONNEMENTS -->
+  <section class="plans" id="abonnement">
+    <div class="container">
+      <h2 class="section-title">Sélectionnez votre abonnement</h2>
+      <div class="plans__table-wrap">
+        <table class="plans__table">
+          <thead>
+            <tr>
+              <th></th>
+              <th class="plans__th">
+                <span class="plans__badge plans__badge--std">Standard<br><small>avec pub</small></span>
+                <div class="plans__price">5,99 €/mois</div>
+              </th>
+              <th class="plans__th">
+                <span class="plans__badge">Standard</span>
+                <div class="plans__price">8,99 €/mois</div>
+              </th>
+              <th class="plans__th plans__th--highlight">
+                <span class="plans__badge plans__badge--prem">Premium</span>
+                <div class="plans__price">11,99 €/mois</div>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Profitez de 12 mois au prix de 10*</td>
+              <td>—</td>
+              <td>82,92 €/an</td>
+              <td class="plans__highlight">119,90 €/an</td>
+            </tr>
+            <tr>
+              <td>Qualité vidéo jusqu'à</td>
+              <td>1080p Full HD</td>
+              <td>1080p Full HD</td>
+              <td class="plans__highlight">4K Ultra HD et HDR</td>
+            </tr>
+            <tr>
+              <td>Lectures simultanées</td>
+              <td>2</td>
+              <td>2</td>
+              <td class="plans__highlight">4</td>
+            </tr>
+            <tr>
+              <td>Téléchargements</td>
+              <td>—</td>
+              <td><img src="img/logo-valide-blanc.svg" alt="Oui" class="plans__check" /></td>
+              <td class="plans__highlight"><img src="img/logo-valide-blanc.svg" alt="Oui" class="plans__check" /></td>
+            </tr>
+            <tr>
+              <td>Prise en charge de Dolby Atmos</td>
+              <td>—</td>
+              <td>—</td>
+              <td class="plans__highlight"><img src="img/logo-valide-blanc.svg" alt="Oui" class="plans__check" /></td>
+            </tr>
+            <tr>
+              <td>Streaming sans publicité**</td>
+              <td>—</td>
+              <td><img src="img/logo-valide-blanc.svg" alt="Oui" class="plans__check" /></td>
+              <td class="plans__highlight"><img src="img/logo-valide-blanc.svg" alt="Oui" class="plans__check" /></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="plans__footnote">* Economies par rapport à un abonnement mensuel.<br>** Publicités limitées à 4 min/h max.</p>
+    </div>
+  </section>
+
+  <!-- MULTI-APPAREILS -->
+  <section class="devices-showcase">
+    <div class="container">
+      <h2 class="section-title">Regardez selon vos envies</h2>
+      <p class="section-sub">Profitez des plus belles histoires au monde, partout et à tout moment.</p>
+      <div class="devices-showcase__img-wrap">
+        <img src="img/original_4.jpeg" alt="Grey's Anatomy sur différents appareils" class="devices-showcase__img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="container features__grid">
+      <div class="feature">
+        <img src="img/logo-bobine-film.png" alt="Divertissement sans fin" class="feature__icon" />
+        <h3 class="feature__title">Un divertissement sans fin</h3>
+        <p>Découvrez des milliers d'heures de séries, films et productions originales.</p>
+      </div>
+      <div class="feature">
+        <img src="img/logo-ecran-couleur.png" alt="Disponible partout" class="feature__icon" />
+        <h3 class="feature__title">Disponible sur vos appareils préférés</h3>
+        <p>Utilisez jusqu'à 4 appareils compatibles en simultané.</p>
+      </div>
+      <div class="feature">
+        <img src="img/logo-loupe.svg" alt="Contrôle parental" class="feature__icon feature__icon--svg" />
+        <h3 class="feature__title">Un contrôle parental intuitif</h3>
+        <p>Protégez votre famille avec un contrôle parental simple d'utilisation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <h2 class="section-title">Questions fréquentes</h2>
+      <div class="faq__list">
+        <details class="faq__item">
+          <summary class="faq__q">Qu'est-ce que Disney+ ?
+            <span class="faq__icon">+</span>
+          </summary>
+          <p class="faq__a">Disney+ est un service de streaming qui propose des milliers de films, séries, documentaires et productions originales des marques Disney, Pixar, Marvel, Star Wars et National Geographic.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Que puis-je regarder sur Disney+ ?
+            <span class="faq__icon">+</span>
+          </summary>
+          <p class="faq__a">Disney+ propose un vaste catalogue incluant les films et séries Disney, Pixar, Marvel, Star Wars, National Geographic, et Star. Vous y trouverez des productions originales exclusives ainsi que des classiques intemporels.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Quel est le prix de l'abonnement Disney+ ?
+            <span class="faq__icon">+</span>
+          </summary>
+          <p class="faq__a">Disney+ propose trois formules : Standard avec pub à 5,99 €/mois, Standard à 8,99 €/mois et Premium à 11,99 €/mois. Des offres annuelles sont disponibles pour économiser par rapport à l'abonnement mensuel.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Quels appareils et plateformes puis-je utiliser avec Disney+ ?
+            <span class="faq__icon">+</span>
+          </summary>
+          <p class="faq__a">Disney+ est compatible avec de nombreux appareils : téléviseurs connectés, ordinateurs, smartphones, tablettes et consoles de jeux. Vous pouvez utiliser jusqu'à 4 appareils simultanément selon votre abonnement.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">L'abonnement Disney+ comprend-il une durée d'engagement ?
+            <span class="faq__icon">+</span>
+          </summary>
+          <p class="faq__a">Non, l'abonnement mensuel Disney+ ne comprend aucun engagement. Vous pouvez résilier à tout moment. Les abonnements annuels sont engageants sur 12 mois.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPAREILS -->
+  <section class="devices">
+    <div class="container">
+      <h2 class="section-title">Accessible sur vos appareils préférés</h2>
+      <div class="devices__grid">
+        <div class="device">
+          <img src="img/logo-television.png" alt="Télévisions" class="device__icon" />
+          <h3 class="device__name">Télévisions</h3>
+          <ul class="device__list">
+            <li>Amazon Fire TV</li>
+            <li>Appareils Android TV</li>
+            <li>Apple TV</li>
+            <li>Chromecast</li>
+            <li>LG</li>
+            <li>Roku</li>
+            <li>Samsung</li>
+          </ul>
+        </div>
+        <div class="device">
+          <img src="img/logo-ecran-ordinateur.png" alt="Ordinateurs" class="device__icon" />
+          <h3 class="device__name">Ordinateurs</h3>
+          <ul class="device__list">
+            <li>Chrome OS</li>
+            <li>MacOS</li>
+            <li>PC Windows</li>
+          </ul>
+        </div>
+        <div class="device">
+          <img src="img/logo-tablet.png" alt="Mobiles et tablettes" class="device__icon" />
+          <h3 class="device__name">Mobiles et tablettes</h3>
+          <ul class="device__list">
+            <li>Tablettes Amazon Fire</li>
+            <li>Appareils Mobiles Android</li>
+            <li>iPhone & iPad</li>
+          </ul>
+        </div>
+        <div class="device">
+          <img src="img/logo-manette.png" alt="Consoles de jeux" class="device__icon" />
+          <h3 class="device__name">Consoles de jeux</h3>
+          <ul class="device__list">
+            <li>PS4</li>
+            <li>PS5</li>
+            <li>Xbox One</li>
+            <li>Xbox Series X</li>
+            <li>Xbox Series S</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <img src="img/logo-disney.svg" alt="Disney+" class="footer__logo" />
+      <nav class="footer__nav">
+        <a href="#">Accueil</a>
+        <a href="#">Conditions générales d'abonnement</a>
+        <a href="#">Règles de Respect de la Vie Privée</a>
+        <a href="#">Droits Essentiels en FLE et en Droit</a>
+        <a href="#">Nettoyage de contenu</a>
+      </nav>
+      <nav class="footer__nav">
+        <a href="#">Partage de contenu</a>
+        <a href="#">Publicités ciblées par centres d'intérêt</a>
+        <a href="#">Aspects compétitifs</a>
+        <a href="#">Aide</a>
+        <a href="#">Offres Disney+</a>
+      </nav>
+      <p class="footer__copy">© 2024 Disney et ses ayants droits. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
