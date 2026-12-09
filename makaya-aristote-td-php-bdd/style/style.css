@@ -1,0 +1,375 @@
+/* ============================================================
+   style.css — Bibliothèque Manga
+   Importé par toutes les pages via : <link rel="stylesheet" href="../style/style.css">
+   (depuis gestion-auteurs/ ou gestion-oeuvres/)
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   Import de la police japonaise Noto Serif JP (Google Fonts)
+   Donne l'aspect typographique "manga / édition japonaise"
+   ------------------------------------------------------------ */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap");
+
+/* ------------------------------------------------------------
+   Palette de couleurs utilisée dans ce fichier :
+   #1a1a2e → bleu nuit très sombre (header, bordures, titres)
+   #c0392b → rouge manga (boutons supprimer, accents)
+   #fdf6e3 → blanc cassé chaud (fond des inputs, texte sur fond sombre)
+   #f4f1ea → beige clair (fond général de la page)
+   #2c2c2c → gris très sombre (texte courant)
+   #7f8c8d → gris moyen (labels, textes secondaires)
+   #27ae60 → vert (messages de succès)
+   ------------------------------------------------------------ */
+
+/* ------------------------------------------------------------
+   Réinitialisation et base
+   box-sizing: border-box → la largeur inclut le padding et la bordure
+   margin/padding: 0 → supprime les espaces par défaut du navigateur
+   ------------------------------------------------------------ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Noto Serif JP", serif;
+  background-color: #f4f1ea;
+  color: #2c2c2c;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding-bottom: 3rem;
+}
+
+/* ------------------------------------------------------------
+   Bande décorative en haut de chaque page
+   body::before crée un élément visuel avant le contenu de la page
+   sans ajouter de balise HTML supplémentaire
+   ------------------------------------------------------------ */
+body::before {
+  content: "";
+  display: block;
+  height: 5px;
+  background: repeating-linear-gradient(
+    90deg,
+    #1a1a2e 0px,
+    #1a1a2e 10px,
+    #c0392b 10px,
+    #c0392b 20px
+  );
+}
+
+/* ------------------------------------------------------------
+   En-tête principal (header)
+   ------------------------------------------------------------ */
+header {
+  background-color: #1a1a2e;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fdf6e3;
+  letter-spacing: 0.06em;
+}
+
+/* Le mot mis en avant dans le titre (ex : <span>Manga</span>thèque) */
+header h1 span {
+  color: #c0392b;
+}
+
+/* Navigation dans le header */
+header nav {
+  display: flex;
+  gap: 8px;
+}
+
+/* ------------------------------------------------------------
+   Contenu principal de la page
+   ------------------------------------------------------------ */
+a {
+  text-decoration: none;
+}
+
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+/* Titre de section (h2) à l'intérieur de main */
+main h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #1a1a2e;
+}
+
+/* ------------------------------------------------------------
+   Tableau de données
+   ------------------------------------------------------------ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border: 2px solid #1a1a2e;
+  border-radius: 4px;
+  overflow: hidden; /* pour que le border-radius s'applique sur le tableau */
+  font-size: 14px;
+}
+
+/* En-tête du tableau */
+thead {
+  background-color: #1a1a2e;
+}
+
+thead th {
+  color: #fdf6e3;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 11px 14px;
+  text-align: left;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+thead th:last-child {
+  border-right: none;
+}
+
+/* Lignes du tableau */
+tbody tr {
+  border-bottom: 1px solid #c8bfa8;
+  transition: background-color 0.1s ease;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background-color: #fdf6e355;
+}
+
+tbody td {
+  padding: 10px 14px;
+  vertical-align: middle;
+}
+
+/* ------------------------------------------------------------
+   Boutons
+   ------------------------------------------------------------ */
+button,
+input[type="submit"] {
+  font-family: "Noto Serif JP", serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 6px 16px;
+  transition:
+    opacity 0.15s ease,
+    transform 0.1s ease;
+  letter-spacing: 0.03em;
+}
+
+button:active,
+input[type="submit"]:active {
+  transform: scale(0.97);
+}
+
+/* Bouton principal (ajouter, valider) */
+.btn-principal {
+  background-color: #1a1a2e;
+  color: #fdf6e3;
+  border: 2px solid #1a1a2e;
+}
+
+.btn-principal:hover {
+  opacity: 0.85;
+}
+
+/* Bouton modifier */
+.btn-modifier {
+  background-color: transparent;
+  color: #1a1a2e;
+  border: 1.5px solid #1a1a2e;
+}
+
+.btn-modifier:hover {
+  background-color: #1a1a2e;
+  color: #fdf6e3;
+}
+
+/* Bouton supprimer */
+.btn-supprimer {
+  background-color: transparent;
+  color: #c0392b;
+  border: 1.5px solid #c0392b;
+}
+
+.btn-supprimer:hover {
+  background-color: #c0392b;
+  color: white;
+}
+
+/* Bouton secondaire (fermer, annuler) */
+.btn-secondaire {
+  background-color: transparent;
+  color: #7f8c8d;
+  border: 1.5px solid #c8bfa8;
+}
+
+.btn-secondaire:hover {
+  background-color: #ece5d8;
+}
+
+/* Groupe de boutons en bas de page ou de formulaire */
+.groupe-boutons {
+  display: flex;
+  gap: 10px;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+}
+
+/* ------------------------------------------------------------
+   Formulaires (pop-up ajouter / modifier)
+   ------------------------------------------------------------ */
+.carte-formulaire {
+  background-color: white;
+  border: 2px solid #1a1a2e;
+  border-radius: 4px;
+  overflow: hidden;
+  max-width: 420px;
+}
+
+.carte-formulaire-titre {
+  background-color: #1a1a2e;
+  color: #fdf6e3;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.carte-formulaire-corps {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Groupe label + input */
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #7f8c8d;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+input[type="text"],
+select {
+  font-family: "Noto Serif JP", serif;
+  font-size: 14px;
+  padding: 8px 11px;
+  border: 1.5px solid #b0a898;
+  border-radius: 4px;
+  background-color: #fdf6e3;
+  color: #2c2c2c;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #1a1a2e;
+}
+
+/* ------------------------------------------------------------
+   Messages de retour (succès / erreur)
+   ------------------------------------------------------------ */
+.message-succes {
+  background-color: #eafaf1;
+  border: 1.5px solid #a9dfbf;
+  border-left: 4px solid #27ae60;
+  color: #1e8449;
+  border-radius: 4px;
+  padding: 9px 14px;
+  font-size: 13px;
+}
+
+.message-erreur {
+  background-color: #fdf0ef;
+  border: 1.5px solid #f5b7b1;
+  border-left: 4px solid #c0392b;
+  color: #922b21;
+  border-radius: 4px;
+  padding: 9px 14px;
+  font-size: 13px;
+}
+
+/* ------------------------------------------------------------
+   Cartes de navigation (page d'accueil)
+   ------------------------------------------------------------ */
+.carte-nav {
+  background-color: white;
+  border: 2px solid #1a1a2e;
+  border-radius: 4px;
+  overflow: hidden;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.carte-nav:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(26, 26, 46, 0.15);
+}
+
+.carte-nav-titre {
+  background-color: #1a1a2e;
+  color: #fdf6e3;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.carte-nav-texte {
+  padding: 16px 20px;
+  font-size: 13px;
+  color: #7f8c8d;
+  line-height: 1.6;
+}
+
+/* ------------------------------------------------------------
+   Pied de page (footer)
+   ------------------------------------------------------------ */
+footer {
+  text-align: center;
+  margin-top: 3rem;
+  padding: 1rem;
+  font-size: 12px;
+  color: #7f8c8d;
+  border-top: 1px solid #c8bfa8;
+}
